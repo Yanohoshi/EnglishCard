@@ -1,0 +1,5 @@
+TELEGRAM_BOT_TOKEN='СВОЙ КЛЮЧ'
+
+DB_NAME='НАЗВАНИЕ ВАШЕЙ БД'
+DB_USER='ЛОГИН POSTGRES'
+DB_PASSWORD='ВАШ ПАРОЛЬ ОТ POSTGRES'
